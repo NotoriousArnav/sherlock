@@ -6,12 +6,12 @@ Apple Discussions
 Archive.org
 Chatujme.cz
 Codolio
-DeviantArt
+Cracked Forum
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerNews
 Hashnode
+Houzz
 Hubski
 Instapaper
 Linktree
@@ -19,6 +19,7 @@ LushStories
 ObservableHQ
 Odysee
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -30,6 +31,7 @@ SlideShare
 Splice
 Spotify
 Trakt
+TrashboxRU
 TryHackMe
 Velomania
 Vero
@@ -42,6 +44,7 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
