@@ -14,9 +14,9 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Linktree
 LushStories
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -24,12 +24,10 @@ Rarible
 Realmeye
 Reddit
 ReverbNation
-RocketTube
 Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
