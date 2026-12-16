@@ -3,7 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -16,7 +15,9 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -29,6 +30,8 @@ Scribd
 Shelf
 SlideShare
 Spotify
+TikTok
+Trakt
 TryHackMe
 Velomania
 Vero
