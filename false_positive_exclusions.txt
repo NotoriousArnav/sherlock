@@ -20,6 +20,7 @@ LushStories
 Memrise
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
 Rarible
 Realmeye
